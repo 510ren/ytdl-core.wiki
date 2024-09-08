@@ -1,6 +1,6 @@
 # @ybd-project/ytdl-core Wiki!
 
-Welcome to the ytdl-core wiki! This wiki describes FAQs, error documentation, and API documentation for ytdl-core!
+Welcome to the ytdl-core wiki! This wiki describes FAQs and API documentation for ytdl-core!
 
 **Let's build a better ytdl-core together!**
 
