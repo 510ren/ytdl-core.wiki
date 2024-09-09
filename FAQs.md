@@ -16,3 +16,8 @@ The solution may not work for private videos, etc. In other cases, the following
 2. Use OAuth2
 3. Change the geographic location in which it operates
 4. Use a proxy (deprecated)
+
+## 2. Do we need to get a new value for `PoToken` or `VisitorData` every time?
+
+No, not needed.
+We are not sure how long PoToken is valid, but it works fine for multiple requests, so we recommend changing it if you start getting errors.
