@@ -21,3 +21,7 @@ The solution may not work for private videos, etc. In other cases, the following
 
 No, not needed.
 We are not sure how long PoToken is valid, but it works fine for multiple requests, so we recommend changing it if you start getting errors.
+
+## 3. How can OAuth2 client ID and client secret be generated?
+
+Please refer to https://support.google.com/cloud/answer/6158849.
