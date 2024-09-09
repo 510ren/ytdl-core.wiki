@@ -25,3 +25,4 @@ We are not sure how long PoToken is valid, but it works fine for multiple reques
 ## 3. How can OAuth2 client ID and client secret be generated?
 
 Please refer to https://support.google.com/cloud/answer/6158849.
+For "internal" or "external", select external.
