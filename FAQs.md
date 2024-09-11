@@ -2,6 +2,8 @@
 
 The following are preliminary answers to frequently asked questions about using ytdl-core.
 
+**Please: If you do not find the answer you expect here, please do not create an issue, but first check the examples folder for an example implementation.**
+
 ## 1. What is “All player APIs responded with an error. (Clients: ...)”?
 
 This error indicates that all APIs used to retrieve information from YouTube returned errors. This error may or may not allow you to continue. Each depends on what type of error the API is returning.
