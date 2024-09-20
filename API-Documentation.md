@@ -38,23 +38,23 @@ The most basic use of `@ybd-project/ytdl-core` is to create class instances. Her
 
 ```ts
 /* Most basic use */
-const ytdl_1 = new YtdlCore();
+const ytdl = new YtdlCore();
 
-ytdl_1.getBasicInfo();
+ytdl.getBasicInfo();
 /* ↑ This `getBasicInfo` function is executed without options. */
 ```
 
 ```ts
 /* You can specify default options */
-const ytdl_2 = new YtdlCore({
+const ytdl = new YtdlCore({
     lang: 'en',
     ...
 });
 
-ytdl_2.getBasicInfo();
+ytdl.getBasicInfo();
 /* ↑ This `getBasicInfo` function is executed with the option `lang: 'en'`. */
 
-ytdl_2.getBasicInfo({
+ytdl.getBasicInfo({
     lang: 'ja',
     ...
 });
