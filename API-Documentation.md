@@ -40,7 +40,7 @@ The most basic use of `@ybd-project/ytdl-core` is to create class instances. Her
 /* Most basic use */
 const ytdl = new YtdlCore();
 
-ytdl.getBasicInfo();
+ytdl.getBasicInfo('https://www.youtube.com/watch?v=ID');
 /* ↑ This `getBasicInfo` function is executed without options. */
 ```
 
@@ -51,10 +51,10 @@ const ytdl = new YtdlCore({
     ...
 });
 
-ytdl.getBasicInfo();
+ytdl.getBasicInfo('https://www.youtube.com/watch?v=ID');
 /* ↑ This `getBasicInfo` function is executed with the option `lang: 'en'`. */
 
-ytdl.getBasicInfo({
+ytdl.getBasicInfo('https://www.youtube.com/watch?v=ID', {
     lang: 'ja',
     ...
 });
