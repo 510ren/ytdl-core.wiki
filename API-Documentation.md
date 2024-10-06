@@ -12,10 +12,6 @@ npm install @ybd-project/ytdl-core@latest
 
 Once installed, import using `require` for JavaScript (Node.js) or `import` for TypeScript.
 
-> [!IMPORTANT]
-> Be sure to import the `YtdlCore` class with `{ YtdlCore }`, since `@ybd-project/ytdl-core` does not use the default export.  
-> It does not have to be `{ YtdlCore }`, but note that the default export is not used.
-
 ```ts
 /* For JS */
 const { YtdlCore } = require('@ybd-project/ytdl-core');
